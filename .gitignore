@@ -1,11 +1,7 @@
 .idea/
 .vscode/
-.vs/
 
-bin/
-obj/
-
-*.user
+/target/
 
 *.vdcrpt-data
 *.mp4

@@ -1,0 +1,33 @@
+[package]
+name = "vdcrpt"
+version = "22.9.1"
+edition = "2021"
+description = "Video corruptor"
+license = "MIT"
+authors = ["branchpanic"]
+default-run = "vdcrpt"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:eframe", "dep:rfd", "dep:open"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+md-5 = "0.11"
+rand = "0.10"
+
+eframe = { version = "0.38", optional = true, default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+rfd = { version = "0.18", optional = true }
+open = { version = "5", optional = true }
+
+[[bin]]
+name = "vdcrpt"
+path = "src/bin/vdcrpt.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "vdcrpt-cli"
+path = "src/bin/vdcrpt-cli.rs"
+
+[profile.release]
+strip = true

@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+## [Unreleased]
+
+### Changes
+
+- Rewrote the library, command line tool, and desktop app in Rust
+- Rebuilt the desktop UI with egui
+- Release archives now build with Cargo instead of the .NET SDK
+
 ## [22.09.01]
 
 ### Changes
