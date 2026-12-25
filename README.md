@@ -1,4 +1,4 @@
-# vdcrpt
+# vdcrpt-rs
 
 Video corruptor. Note: can produce loud audio and flashing imagery.
 
